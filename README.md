@@ -1,176 +1,235 @@
 
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=220&section=header&text=Manoj%20M%20S&fontSize=52&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Network%20Security%20%7C%20Ethical%20Hacking&descAlignY=55&descSize=18&descColor=E6EDF3" width="100%" alt="Manoj M S header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090E17,50:102A2A,100:00D68F&height=230&section=header&text=MANOJ%20M%20S&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=Cybersecurity%20%7C%20Network%20Security%20%7C%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=whoami+%3D%3E+Manoj+M+S;role+%3D%3E+Cybersecurity+Student;focus+%3D%3E+Network+Security+%2B+Ethical+Hacking;status+%3D%3E+Currently+learning...+%F0%9F%94%90" alt="Typing SVG"/>
+<a href="https://github.com/maannnoojj">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=00D68F&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Manoj+M+S;Cybersecurity+Student;Exploring+Network+Security;Learning+Linux+%26+Ethical+Hacking;Building+Projects+and+Learning+Every+Day" alt="Typing SVG"/>
+</a>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=maannnoojj&label=PROFILE%20VIEWS&color=00FF41&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/maannnoojj?label=FOLLOWERS&style=for-the-badge&color=0D1117&labelColor=00FF41)
-![Status](https://img.shields.io/badge/STATUS-LEARNING%20%26%20BUILDING-00FF41?style=for-the-badge&labelColor=0D1117)
+<a href="https://github.com/maannnoojj">
+<img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/manojsrinivasams/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:iammanojms2006@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=maannnoojj&label=Profile%20Views&color=00D68F&style=flat-square" alt="Profile views"/>
 
 </div>
 
-<br/>
+---
 
-## ```> whoami```
+<!-- ================= ABOUT ================= -->
+
+## 👨‍💻 About Me
 
 ```yaml
-name:        Manoj M S
-role:        Cybersecurity Student
-learning:    Network Security, Linux, Ethical Hacking Fundamentals
-building:    JARVIS (AI Meeting Assistant)
-open_to:     Collaboration on Agri Assist AI
-ask_me:      Networking, React, Security Basics
-contact:     iammanojms2006@gmail.com
-portfolio:   https://manojmsdev.vercel.app/
-fun_fact:    Into coding & sports
+name: Manoj M S
+role: Cybersecurity Student
+interests:
+  - Network Security
+  - Ethical Hacking
+  - Linux & System Administration
+  - Web Development
+currently_learning:
+  - Networking Fundamentals
+  - Security Tools
+  - Python Automation
+currently_building:
+  - JARVIS AI Meeting Assistant
+open_to: Collaboration & Learning Opportunities
 ```
 
-<br/>
+I'm a Computer Science student interested in understanding how systems, networks, and applications work — and how to make them more secure.
 
-## ```> about_me.sh```
+I enjoy exploring new technologies, building practical projects, and continuously improving my technical skills.
 
-- 🔐 Cybersecurity student exploring **Network Security, Linux, and Ethical Hacking Fundamentals**.
-- 🌱 Currently learning **networking protocols, security tools, and secure coding practices**.
-- 👯 Open to collaborating on [Agri Assist AI](https://github.com/maannnoojj/Agriassistai).
-- 🛠️ Building [JARVIS](https://github.com/maannnoojj/JARVIS) — an AI meeting assistant that automates scheduling, agendas, and follow-ups.
-- 💬 Ask me about **Networking, React, and Security Basics**.
-- 📫 Reach me at **iammanojms2006@gmail.com**.
-- 🌐 Portfolio: [manojmsdev.vercel.app](https://manojmsdev.vercel.app/).
-- 📄 Resume: [GitHub Repository](https://github.com/maannnoojj/resume-).
+- 🔐 Exploring cybersecurity and network security.
+- 🐧 Practising Linux and command-line tools.
+- 🌐 Learning networking protocols and packet analysis.
+- 💻 Developing web applications.
+- 🚀 Interested in collaborative projects and practical learning.
 
-<br/>
+---
 
-## ```> security_learning_path.log```
+<!-- ================= LEARNING ================= -->
+
+## 🎯 Current Learning Journey
 
 <div align="center">
 
-| Domain | Focus |
-|:---|:---|
-| 🐧 **Linux & CLI** | Building daily-driver comfort with the terminal |
-| 🌐 **Networking** | Protocols, packet flow, TCP/IP fundamentals |
-| 🔍 **Recon & Analysis** | Exploring tools like Nmap & Wireshark |
-| 🛡️ **Web App Security** | OWASP basics and secure coding practices |
-| 🚩 **CTFs** | Getting started with hands-on challenges |
-| 🐍 **Scripting** | Python for automation and security tooling |
+| Area | Currently Exploring |
+|:---:|:---|
+| 🐧 Linux | Commands, permissions, system administration |
+| 🌐 Networking | TCP/IP, OSI Model, DNS, DHCP, ARP |
+| 🔍 Reconnaissance | Nmap, network discovery |
+| 📡 Packet Analysis | Wireshark, network traffic |
+| 🛡️ Cybersecurity | Security fundamentals, OWASP |
+| 🐍 Python | Automation and scripting |
 
 </div>
 
-<br/>
+---
 
-## ```> tech_arsenal --list```
+<!-- ================= TECH STACK ================= -->
 
-**Core Languages**
+## 🛠️ Technologies & Tools
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+**Programming Languages**
 
-**Security & Systems**
+<p>
+<img src="https://skillicons.dev/icons?i=c,java,python,js,ts" />
+</p>
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-3776AB?style=for-the-badge&logo=nmap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Web Development**
 
-**Web, Cloud & Data**
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind" />
+</p>
 
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+**Systems & Cybersecurity**
 
-**Mobile & Other**
+<p>
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,git,github" />
+</p>
 
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-313131?style=for-the-badge&logo=unrealengine&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+**Cloud & Database**
 
-<br/>
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,firebase,aws,gcp" />
+</p>
 
-## ```> featured_projects --top```
+**Other Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=android,flutter,unreal,ps" />
+</p>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 Featured Projects
 
 <div align="center">
 
 <a href="https://github.com/maannnoojj/JARVIS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=JARVIS&theme=tokyonight&hide_border=true" alt="JARVIS repository"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=JARVIS&theme=github_dark&hide_border=true" />
 </a>
 
 <a href="https://github.com/maannnoojj/Agriassistai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=Agriassistai&theme=tokyonight&hide_border=true" alt="Agri Assist AI repository"/>
-</a>
-
-<a href="https://github.com/maannnoojj/profile_portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=profile_portfolio&theme=tokyonight&hide_border=true" alt="Portfolio repository"/>
-</a>
-
-<a href="https://github.com/maannnoojj/resume-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=resume-&theme=tokyonight&hide_border=true" alt="Resume repository"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=Agriassistai&theme=github_dark&hide_border=true" />
 </a>
 
 </div>
 
-- **[JARVIS](https://github.com/maannnoojj/JARVIS)** — AI meeting assistant that automates scheduling, prepares agendas, sends reminders, and captures follow-ups.
-- **[Agri Assist AI](https://github.com/maannnoojj/Agriassistai)** — Open to collaborators.
-- **PRODIGY_FS_02 / 03 / 05** — Full-stack development track projects.
+### 🤖 JARVIS – AI Meeting Assistant
 
-<br/>
+An AI-powered meeting assistant project focused on simplifying meeting-related tasks.
 
-## ```> github_stats --analyze```
+- Automated scheduling
+- Meeting agendas
+- Reminders
+- Follow-up management
+
+**Repository:** [View JARVIS](https://github.com/maannnoojj/JARVIS)
+
+### 🌱 Agri Assist AI
+
+An agricultural technology project exploring AI-based assistance for agriculture.
+
+**Repository:** [View Agri Assist AI](https://github.com/maannnoojj/Agriassistai)
+
+### 💻 Other Development Projects
+
+- PRODIGY_FS_02
+- PRODIGY_FS_03
+- PRODIGY_FS_05
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maannnoojj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=maannnoojj&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=maannnoojj&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=maannnoojj&theme=github-dark-blue&hide_border=true"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maannnoojj&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages"/>
+<br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=maannnoojj&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maannnoojj&layout=compact&theme=github_dark&hide_border=true"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=maannnoojj&theme=algolia&no-frame=true&row=1&column=6" width="100%"/>
 
 </div>
 
-<br/>
+---
 
-## ```> connect --all```
+<!-- ================= CONNECT ================= -->
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojsrinivasams/)
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/maannnoojj)
-
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/manojsrinivasa)
-
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/manojms2006)
-
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/maannnoojj)
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/manoj_1112)
-
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iammanojms2006@gmail.com)
-
-</div>
-
-<br/>
+## 🌐 Let's Connect
 
 <div align="center">
 
-<i>"Security isn't a product, it's a process — and I'm just getting started."</i>
+<a href="https://www.linkedin.com/in/manojsrinivasams/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/maannnoojj">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.youtube.com/c/manojsrinivasa">
+<img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+<a href="https://kaggle.com/manojms2006">
+<img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/manoj_1112">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.hackerrank.com/maannnoojj">
+<img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=100&section=footer" width="100%" alt="Footer"/>
+📧 **Email:** iammanojms2006@gmail.com
+
+🌐 **Portfolio:** [manojmsdev.vercel.app](https://manojmsdev.vercel.app/)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💭 A Little Note
+
+*"Learning how technology works. Building things that matter. Making systems more secure."*
+
+<br/>
+
+**Thanks for visiting my profile!** ⭐
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D68F,50:102A2A,100:090E17&height=110&section=footer" width="100%"/>
 
 </div>
