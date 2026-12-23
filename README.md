@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=220&section=header&text=Manoj%20M%20S&fontSize=52&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Network%20Security%20%7C%20Ethical%20Hacking&descAlignY=55&descSize=18&descColor=E6EDF3" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=220&section=header&text=Manoj%20M%20S&fontSize=52&fontColor=00FF41&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20Student%20%7C%20Network%20Security%20%7C%20Ethical%20Hacking&descAlignY=55&descSize=18&descColor=E6EDF3" width="100%" alt="Manoj M S header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=whoami+%3D%3E+Manoj+M+S;role+%3D%3E+Cybersecurity+Student;focus+%3D%3E+Network+Security+%2B+Ethical+Hacking;status+%3D%3E+Currently+learning...+%F0%9F%94%90" alt="Typing SVG"/>
 
@@ -20,26 +21,26 @@
 name:        Manoj M S
 role:        Cybersecurity Student
 learning:    Network Security, Linux, Ethical Hacking Fundamentals
-building:    JARVIS (AI meeting assistant)
+building:    JARVIS (AI Meeting Assistant)
 open_to:     Collaboration on Agri Assist AI
 ask_me:      Networking, React, Security Basics
 contact:     iammanojms2006@gmail.com
-portfolio:   //manojmsdev.vercel.app/
-fun_fact:    into coding & sports
+portfolio:   https://manojmsdev.vercel.app/
+fun_fact:    Into coding & sports
 ```
 
 <br/>
 
 ## ```> about_me.sh```
 
-- 🔐 Cybersecurity student, currently deep-diving into **network security, Linux, and ethical hacking fundamentals**
-- 🌱 Learning: **networking protocols, security tooling, and secure coding practices**
-- 👯 Open to collaborating on **[Agri Assist AI](https://github.com/maannnoojj/Agriassistai)**
-- 🛠️ Building **[JARVIS](https://github.com/maannnoojj/JARVIS)** — a smart meeting assistant that automates scheduling, agendas, and follow-ups
-- 💬 Ask me about **networking, React, and security basics**
-- 📫 Reach me at **iammanojms2006@gmail.com**
-- 🌐 Portfolio: **[manojmsportfoliodev.ercel.app](https://manojmsdev.vercel.app/)**
-- 📄 Resume: **[github.com/maannnoojj/resume-](https://github.com/maannnoojj/resume-)**
+- 🔐 Cybersecurity student exploring **Network Security, Linux, and Ethical Hacking Fundamentals**.
+- 🌱 Currently learning **networking protocols, security tools, and secure coding practices**.
+- 👯 Open to collaborating on [Agri Assist AI](https://github.com/maannnoojj/Agriassistai).
+- 🛠️ Building [JARVIS](https://github.com/maannnoojj/JARVIS) — an AI meeting assistant that automates scheduling, agendas, and follow-ups.
+- 💬 Ask me about **Networking, React, and Security Basics**.
+- 📫 Reach me at **iammanojms2006@gmail.com**.
+- 🌐 Portfolio: [manojmsdev.vercel.app](https://manojmsdev.vercel.app/).
+- 📄 Resume: [GitHub Repository](https://github.com/maannnoojj/resume-).
 
 <br/>
 
@@ -48,13 +49,13 @@ fun_fact:    into coding & sports
 <div align="center">
 
 | Domain | Focus |
-|---|---|
+|:---|:---|
 | 🐧 **Linux & CLI** | Building daily-driver comfort with the terminal |
 | 🌐 **Networking** | Protocols, packet flow, TCP/IP fundamentals |
 | 🔍 **Recon & Analysis** | Exploring tools like Nmap & Wireshark |
-| 🛡️ **Web App Security** | OWASP basics, secure coding practices |
+| 🛡️ **Web App Security** | OWASP basics and secure coding practices |
 | 🚩 **CTFs** | Getting started with hands-on challenges |
-| 🐍 **Scripting** | Python for automation & security tooling |
+| 🐍 **Scripting** | Python for automation and security tooling |
 
 </div>
 
@@ -103,24 +104,26 @@ fun_fact:    into coding & sports
 <div align="center">
 
 <a href="https://github.com/maannnoojj/JARVIS">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=JARVIS&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=JARVIS&theme=tokyonight&hide_border=true" alt="JARVIS repository"/>
 </a>
+
 <a href="https://github.com/maannnoojj/Agriassistai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=Agriassistai&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=Agriassistai&theme=tokyonight&hide_border=true" alt="Agri Assist AI repository"/>
 </a>
-<br/>
+
 <a href="https://github.com/maannnoojj/profile_portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=profile_portfolio&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=profile_portfolio&theme=tokyonight&hide_border=true" alt="Portfolio repository"/>
 </a>
+
 <a href="https://github.com/maannnoojj/resume-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=resume-&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=maannnoojj&repo=resume-&theme=tokyonight&hide_border=true" alt="Resume repository"/>
 </a>
 
 </div>
 
-- **[JARVIS](https://github.com/maannnoojj/JARVIS)** — AI meeting buddy that automates scheduling, prepares agendas, sends reminders, and captures follow-ups
-- **[Agri Assist AI](https://github.com/maannnoojj/Agriassistai)** — open to collaborators
-- **PRODIGY_FS_02 / 03 / 05** — full-stack development track projects
+- **[JARVIS](https://github.com/maannnoojj/JARVIS)** — AI meeting assistant that automates scheduling, prepares agendas, sends reminders, and captures follow-ups.
+- **[Agri Assist AI](https://github.com/maannnoojj/Agriassistai)** — Open to collaborators.
+- **PRODIGY_FS_02 / 03 / 05** — Full-stack development track projects.
 
 <br/>
 
@@ -128,28 +131,34 @@ fun_fact:    into coding & sports
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maannnoojj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=maannnoojj&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=maannnoojj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub statistics"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maannnoojj&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=maannnoojj&theme=tokyonight&hide_border=true" height="165" alt="GitHub contribution streak"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=maannnoojj&theme=tokyonight&no-frame=true&row=1&column=6" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maannnoojj&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Most used programming languages"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=maannnoojj&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub trophies"/>
 
 </div>
 
 <br/>
-
 
 ## ```> connect --all```
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manojsrinivasams/)
+
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/maannnoojj)
+
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/c/manojsrinivasa)
+
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/manojms2006)
+
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/maannnoojj)
+
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/manoj_1112)
+
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iammanojms2006@gmail.com)
 
 </div>
@@ -157,7 +166,11 @@ fun_fact:    into coding & sports
 <br/>
 
 <div align="center">
-<i>"Security isn't a product, it's a process — and I'm just getting started."</i>
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=100&section=footer" width="100%"/>
+<i>"Security isn't a product, it's a process — and I'm just getting started."</i>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00FF41&height=100&section=footer" width="100%" alt="Footer"/>
+
+</div>
